@@ -1,4 +1,4 @@
-# CS-5101 — Karachi's Smartest Transport Planner
+# Karachi's Smartest Transport Planner
 
 ## Files
 
